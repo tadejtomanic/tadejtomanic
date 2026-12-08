@@ -20,11 +20,9 @@
 
 ---
 
-```bash
-$ whoami
-```
+## About me
 
-Data scientis with a PhD in Physics, working at the intersection of **artificial intelligence, computational science, and engineering**.
+Data scientist with a PhD in Physics, working at the intersection of **artificial intelligence, computational science, and engineering**.
 
 My work spans **medical AI, Earth observation, and space technology** — from developing machine learning methods and conducting experimental research to engineering scalable AI systems and deploying models into production.
 
@@ -32,9 +30,9 @@ I enjoy tackling complex problems, exploring new technologies, and turning scien
 
 ---
 
-## `$ research_and_build`
+## What I work on
 
-### `01` — Medical AI & Computational Imaging 🧬
+### 🧬 Medical AI & Computational Imaging
 
 Developing intelligent solutions for medical imaging and healthcare.
 
@@ -42,7 +40,7 @@ Developing intelligent solutions for medical imaging and healthcare.
 - Biomedical optics, hyperspectral imaging and image analysis
 - AI-assisted clinical decision support
 
-### `02` — Earth Observation & Space Technology 🛰️
+### 🛰️ Earth Observation & Space Technology
 
 Using machine learning to understand our planet from above.
 
@@ -51,7 +49,7 @@ Using machine learning to understand our planet from above.
 - Self-supervised learning and model benchmarking
 - Large-scale remote sensing data pipelines
 
-### `03` — AI & ML Engineering ⚙️
+### ⚙️ AI & ML Engineering
 
 Turning research ideas into robust, scalable systems.
 
@@ -63,7 +61,7 @@ Turning research ideas into robust, scalable systems.
 
 ---
 
-## `$ tech_stack`
+## Tech stack
 
 **Languages & Scientific Computing**
 
@@ -109,7 +107,7 @@ Turning research ideas into robust, scalable systems.
 
 ---
 
-## `$ research_expertise`
+## Expertise
 
 | Domain                      | Areas of expertise                                                           |
 | :-------------------------- | :--------------------------------------------------------------------------- |
@@ -123,7 +121,7 @@ Turning research ideas into robust, scalable systems.
 
 ---
 
-## `$ background`
+## Background
 
 - 🎓 **PhD in Physics** — University of Ljubljana (2025)
 - 🔬 Research in biomedical optics, medical physics and computational imaging
@@ -133,20 +131,9 @@ Turning research ideas into robust, scalable systems.
 
 ---
 
-## `$ github_stats`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tadejtomanic&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9B5&icon_color=00D9B5&text_color=C9D1D9" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tadejtomanic&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9B5&text_color=C9D1D9" alt="Top Languages"/>
-</div>
-
----
-
 <div align="center">
 
-```text
-"Stay curious. Build things. Make an impact."
-```
+*Stay curious. Build things. Make an impact.*
 
 <img src="https://komarev.com/ghpvc/?username=tadejtomanic&style=flat-square&color=00D9B5&label=PROFILE+VIEWS" alt="Profile views"/>
 
