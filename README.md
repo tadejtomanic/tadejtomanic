@@ -7,7 +7,7 @@
 
   <h1>Tadej Tomanič</h1>
 
-  <h3>Data Scientist, Research Scientist or AI Engineer?</h3>
+  <h3>Data Scientist, Research Scientist, or AI Engineer?</h3>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=00D9B5&center=true&vCenter=true&width=700&lines=Medical+AI+%26+Computational+Imaging;Earth+Observation+%26+Space+Technology;Foundation+Models+%26+Agentic+AI;From+Scientific+Research+to+Production+AI" alt="Typing SVG"/>
 
@@ -111,12 +111,13 @@ Turning research ideas into robust, scalable systems.
 
 | Domain                      | Areas of expertise                                                           |
 | :-------------------------- | :--------------------------------------------------------------------------- |
-| **Artificial Intelligence** | Machine Learning, Deep Learning, Computer Vision, Foundation Models          |
+| **Artificial Intelligence** | Machine Learning, Deep Learning, Computer Vision, Foundation Models, Knowledge Graphs |
 | **Generative AI**           | LLMs, RAG, AI Agents, Agentic Systems, MCP, Vector Databases                 |
 | **ML Engineering**          | MLOps, Model Deployment, CI/CD, DevOps, Distributed Computing                |
 | **Scientific Research**     | Experimental Research, Statistics, Modeling, Data Science, Analytics         |
 | **Biomedical Science**      | Medical Physics, Medical Imaging, Optics, Optical Imaging, Clinical Research |
 | **Earth Observation**       | Remote Sensing, Satellite Imagery, Geospatial AI, Self-Supervised Learning   |
+| **Space Technology**        | Spacecraft Operations, Telemetry Analysis, Anomaly Analysis                  |
 | **Research Translation**    | R&D, Translational Science, Preclinical Studies, Technical Writing           |
 
 ---
