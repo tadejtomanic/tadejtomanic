@@ -5,7 +5,7 @@
 <div align="center">
   <img src="assets/profile-header.jpg" width="100%" alt="Biomedical imaging, artificial intelligence and Earth observation"/>
 
-  <h1>Tadej Tomanič</h1>
+  <h1>dr. Tadej Tomanič</h1>
 
   <h3>Medical Physicist, Data Scientist, Research Scientist, or AI Engineer?</h3>
 
