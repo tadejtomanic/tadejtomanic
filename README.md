@@ -7,7 +7,7 @@
 
   <h1>Tadej Tomanič</h1>
 
-  <h3>Data Scientist, Research Scientist, or AI Engineer?</h3>
+  <h3>Medical Physicist, Data Scientist, Research Scientist, or AI Engineer?</h3>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=00D9B5&center=true&vCenter=true&width=700&lines=Medical+AI+%26+Computational+Imaging;Earth+Observation+%26+Space+Technology;Foundation+Models+%26+Agentic+AI;From+Scientific+Research+to+Production+AI" alt="Typing SVG"/>
 
@@ -22,7 +22,7 @@
 
 ## About me
 
-Data scientist with a PhD in Physics, working at the intersection of **artificial intelligence, computational science, and engineering**.
+Medical physicist and data scientist with a PhD in Physics, working at the intersection of **artificial intelligence, computational science, and engineering**.
 
 My work spans **medical AI, Earth observation, and space technology** — from developing machine learning methods and conducting experimental research to engineering scalable AI systems and deploying models into production.
 
@@ -125,6 +125,7 @@ Turning research ideas into robust, scalable systems.
 ## Background
 
 - 🎓 **PhD in Physics** — University of Ljubljana (2025)
+- 🩻 **Medical Physicist** — experience in medical imaging (PET, CT, MRI) including image reconstruction, radiotherapy and treatment planning
 - 🔬 Research in biomedical optics, medical physics and computational imaging
 - 🛰️ Experience in Earth observation, satellite data and machine learning research
 - 📝 Scientific publications in biomedical optics and imaging
